@@ -1,0 +1,150 @@
+[
+  {
+    "id": "session-limit",
+    "original": "You've hit your session limit",
+    "scope": "当前 5 小时窗口的订阅额度，跨模型及 Claude 各客户端共用。",
+    "reset": "从该窗口第一条消息起算，5 小时后恢复；具体看提示里的 resets 和 Settings > Usage。",
+    "action": "等当前窗口重置；需要继续时，先了解并设置用量积分花费上限。换模型不会补回这份额度。",
+    "steps": [
+      "在 Claude Code 输入 `/usage`，或打开 [Settings > Usage](https://claude.ai/settings/usage)，核对当前窗口及每周额度。",
+      "看提示里的恢复时刻。当前窗口恢复后，如果每周额度也用完了，仍要按每周上限处理。",
+      "如果不能等，再查看账号是否支持用量积分，先设置花费上限；经常被打断时，再对照自己的账单评估档位。"
+    ],
+    "faq": [
+      {
+        "q": "换成 Sonnet 或去网页版能恢复吗？",
+        "a": "当前窗口的额度跨模型和客户端共用，换模型或客户端不会补回。若提示指的是单个模型系列的上限，应按模型上限页处理。"
+      },
+      {
+        "q": "为什么没用满五小时就被限制？",
+        "a": "五小时是重置窗口，不是持续工作时长承诺。对话、文件、模型和 effort 等都会影响额度消耗。"
+      },
+      {
+        "q": "窗口恢复后还是用不了，先查哪里？",
+        "a": "在 `/usage` 或 Settings > Usage 查每周上限和模型系列上限，再按实际提示处理。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Claude Code 错误说明",
+        "url": "https://code.claude.com/docs/en/errors"
+      },
+      {
+        "title": "用量与长度限制",
+        "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work"
+      }
+    ],
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "weekly-limit",
+    "original": "You've hit your weekly limit",
+    "scope": "当前账号的通用每周订阅额度；与 5 小时窗口是两层独立限制。",
+    "reset": "每个账号有固定的每周重置日与时刻，以提示和 Settings > Usage 为准，不统一规定周一。",
+    "action": "等每周重置，或在账号支持时使用另付费用的用量积分；换模型不会补回通用周额度。",
+    "steps": [
+      "打开 `/usage` 或 [Settings > Usage](https://claude.ai/settings/usage)，确认是通用周额度，还是某个模型单独的周上限。",
+      "记下账号显示的下一次每周重置时间。5 小时窗口重置不会补回已经用完的周额度。",
+      "如果这周仍需继续，先查看用量积分及花费上限；下次评估升档时，用几周的实际账单和受影响任务判断。"
+    ],
+    "faq": [
+      {
+        "q": "每个人都是周一零点重置吗？",
+        "a": "不是。账号有自己固定的每周重置时间，提示里出现周一只是那个账号的时间。以你的 Usage 页面为准。"
+      },
+      {
+        "q": "等五小时或换个模型有用吗？",
+        "a": "对通用每周上限没有用。五小时额度和每周额度分别计算，通用周额度跨模型共用。"
+      },
+      {
+        "q": "已经用 Ultra，还会遇到周上限吗？",
+        "a": "会。已验证的 Ultra 账号免五小时限制，仍有每周额度；具体档位规则看档位对照页。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Claude Code 错误说明",
+        "url": "https://code.claude.com/docs/en/errors"
+      },
+      {
+        "title": "用量与长度限制",
+        "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work"
+      },
+      {
+        "title": "订阅与 Claude Code 的用量关系",
+        "url": "https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan"
+      }
+    ],
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "model-limit",
+    "original": "You've hit your Opus limit",
+    "scope": "提示点名的模型系列。Sonnet 等其他系列也可能有各自的上限，区别于通用 session / weekly limit。",
+    "reset": "看这条模型上限提示自己的 resets 时间，不能拿其他窗口的重置时间代替。",
+    "action": "用 `/model` 选择提示点名系列以外、且你仍有额度和使用权限的模型。",
+    "steps": [
+      "先看提示里是模型名，还是 session / weekly。只有模型系列上限才能按这一页处理。",
+      "在 Claude Code 输入 `/model`，查看可以使用的其他模型系列，再选择适合当前任务的一个。",
+      "如果切换后仍显示限制，再用 `/usage` 查通用窗口或另一个模型的额度，按新提示处理。"
+    ],
+    "faq": [
+      {
+        "q": "Opus limit 是整个账号的额度都用完了吗？",
+        "a": "不等于。它针对 Opus 这个系列；通用窗口或每周额度是否还有，要另看 `/usage`。"
+      },
+      {
+        "q": "换模型就肯定能继续吗？",
+        "a": "还要有目标模型的使用权限和剩余额度。如果通用 session 或 weekly 额度也用完，换模型不会恢复。"
+      },
+      {
+        "q": "Sonnet limit 和这里的处理一样吗？",
+        "a": "判断方式相同：先确认是哪一系列，再选该系列以外且能使用的模型，或等提示显示的恢复时间。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Claude Code 错误说明",
+        "url": "https://code.claude.com/docs/en/errors"
+      }
+    ],
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "account-on-hold",
+    "original": "Your account is on hold",
+    "scope": "Claude 登录账号处于暂停状态；这不是用量窗口耗尽。",
+    "reset": "不是等待 5 小时或一周就会恢复的额度问题，应查看账号受限页面并走官方申诉。",
+    "action": "用受影响账号登录 claude.ai，再打开 restricted 页面查看详情或申诉；组织暂停则按组织入口申请复核。",
+    "steps": [
+      "用收到提示的账号登录 [claude.ai](https://claude.ai)，再打开 [账号受限页面](https://claude.ai/restricted)。官方要求登录后才能访问申诉表。",
+      "如果认为暂停有误，按页面入口提交真实情况；若显示的是组织暂停，在对应组织旁申请复核。",
+      "需要聊天资料时，查看同一个受限页面上的数据导出选项。能导出的范围可能取决于限制原因；不要假定所有资料一定可下载。"
+    ],
+    "faq": [
+      {
+        "q": "重新登录或等额度重置能解决吗？",
+        "a": "同一账号重新登录不会解除暂停；这不是用量窗口限制，应在受限页面看详情或申诉。"
+      },
+      {
+        "q": "为什么打不开申诉表？",
+        "a": "先确认已用受影响账号登录 claude.ai。帮助中心明确写明，申诉表需要登录才能访问。"
+      },
+      {
+        "q": "账号暂停后从哪里导出数据？",
+        "a": "官方说明登录后的受限页面会显示申诉及数据操作入口；可访问、可导出的数据范围可能受限制。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Claude Code 错误说明",
+        "url": "https://code.claude.com/docs/en/errors"
+      },
+      {
+        "title": "账号暂停与申诉",
+        "url": "https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals"
+      }
+    ],
+    "checkedAt": "2026-12-18"
+  }
+]
