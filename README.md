@@ -1,8 +1,19 @@
 # Claude 订阅档位对照（中文）
 
+<p>
+  <a href="https://claudeback.cn/claude/plans?utm_source=github&utm_campaign=plans-badge"><img src="https://img.shields.io/badge/在线交互对照-claudeback.cn-1f6feb" alt="在线交互对照 claudeback.cn"></a>
+  <a href="https://claudeback.cn/tools/subscription-vs-api?utm_source=github&utm_campaign=plans-badge"><img src="https://img.shields.io/badge/计算器-订阅_vs_API-2ea44f" alt="订阅 vs API 月费用计算器"></a>
+  <a href="https://claudeback.cn/?utm_source=github&utm_campaign=plans-badge#compare"><img src="https://img.shields.io/badge/人民币开通-Pro_%2F_Max-d97757" alt="人民币开通 Pro / Max"></a>
+</p>
+
 把 Anthropic 官方分散在定价页和帮助中心里的 Claude 订阅规则，整理成一张带来源和核对日期的表。每月复核一次，官方改价、改档时随时更新。
 
 > 最近核对：2026-12-21（档位核心表同源于站点 `plans.json`，核对于 2026-12-18）。价格为美元、网页订阅基准价；App Store 和 Google Play 内购价格可能不同。官方说明「Price and plans are subject to change at Anthropic's discretion」，以 [claude.com/pricing](https://claude.com/pricing) 为准。
+
+> [!TIP]
+> **快速入口（[claudeback.cn](https://claudeback.cn/?utm_source=github&utm_campaign=plans-top)）**：
+> - 🔍 **在线档位两两对比**：[claudeback.cn/claude/plans](https://claudeback.cn/claude/plans?utm_source=github&utm_campaign=plans-top) ｜ 🧮 **订阅与 API 月费计算器**：[claudeback.cn/tools/subscription-vs-api](https://claudeback.cn/tools/subscription-vs-api?utm_source=github&utm_campaign=plans-top)
+> - 💳 **没有海外信用卡？** 可在 [claudeback.cn](https://claudeback.cn/?utm_source=github&utm_campaign=plans-top#compare) 用人民币开通独立 Pro / Max 账号（不中转对话，见 [关于与隐私边界](https://claudeback.cn/about?utm_source=github&utm_campaign=plans-top) 和 [购买指南](https://github.com/claudeback-cn/Claude-Pro-Max-Subscription-CN)）
 
 ## 最近的变化
 
