@@ -1,0 +1,302 @@
+{
+  "checkedAt": "2026-12-18",
+  "currency": "USD",
+  "sources": {
+    "pricing": {
+      "title": "Anthropic 定价与权益表",
+      "url": "https://claude.com/pricing"
+    },
+    "pro": {
+      "title": "Pro 计划说明",
+      "url": "https://support.claude.com/en/articles/8325606-what-is-the-pro-plan"
+    },
+    "max": {
+      "title": "Max 计划说明",
+      "url": "https://support.claude.com/en/articles/11049741-what-is-the-max-plan"
+    },
+    "ultra": {
+      "title": "Ultra 计划说明",
+      "url": "https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan"
+    },
+    "team": {
+      "title": "Team 计划说明",
+      "url": "https://support.claude.com/en/articles/9266767-what-is-the-team-plan"
+    },
+    "credits": {
+      "title": "月度 API 额度",
+      "url": "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans"
+    },
+    "orgExport": {
+      "title": "组织数据导出",
+      "url": "https://support.claude.com/en/articles/13346720-export-your-organization-s-data"
+    },
+    "usage": {
+      "title": "用量与长度限制",
+      "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work"
+    },
+    "fable": {
+      "title": "Fable 各档位用量规则",
+      "url": "https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan"
+    },
+    "usageCredits": {
+      "title": "用量积分说明",
+      "url": "https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans"
+    }
+  },
+  "plans": [
+    {
+      "id": "free",
+      "name": "Free",
+      "monthlyUsd": 0,
+      "annualUsd": null,
+      "unit": "account",
+      "sessionFactor": null,
+      "weeklyFactor": null,
+      "verifiedNoSessionLimit": false,
+      "code": false,
+      "opus": false,
+      "projects": "最多 5 个",
+      "research": false,
+      "fable": "不包含",
+      "apiCreditsUsd": 0,
+      "sourceIds": [
+        "pricing"
+      ]
+    },
+    {
+      "id": "pro",
+      "name": "Pro",
+      "monthlyUsd": 20,
+      "annualUsd": 200,
+      "unit": "account",
+      "sessionFactor": 1,
+      "weeklyFactor": 1,
+      "verifiedNoSessionLimit": false,
+      "code": true,
+      "opus": true,
+      "projects": "有",
+      "research": true,
+      "fable": "不含在套餐额度内，走用量积分另付",
+      "apiCreditsUsd": 0,
+      "sourceIds": [
+        "pricing",
+        "pro",
+        "fable",
+        "usageCredits"
+      ]
+    },
+    {
+      "id": "max",
+      "name": "Max",
+      "monthlyUsd": 100,
+      "annualUsd": null,
+      "unit": "account",
+      "sessionFactor": 5,
+      "weeklyFactor": 5,
+      "verifiedNoSessionLimit": false,
+      "code": true,
+      "opus": true,
+      "projects": "有",
+      "research": true,
+      "fable": "包含在套餐内，最多使用周额度的一半",
+      "apiCreditsUsd": 100,
+      "sourceIds": [
+        "pricing",
+        "max",
+        "credits",
+        "fable"
+      ]
+    },
+    {
+      "id": "ultra",
+      "name": "Ultra",
+      "monthlyUsd": 200,
+      "annualUsd": null,
+      "unit": "account",
+      "sessionFactor": null,
+      "weeklyFactor": 10,
+      "verifiedNoSessionLimit": true,
+      "code": true,
+      "opus": true,
+      "projects": "有",
+      "research": true,
+      "fable": "包含在套餐内，最多使用周额度的一半",
+      "apiCreditsUsd": 200,
+      "sourceIds": [
+        "pricing",
+        "ultra",
+        "credits",
+        "fable"
+      ]
+    },
+    {
+      "id": "team-standard",
+      "name": "Team 标准席位",
+      "monthlyUsd": 25,
+      "annualUsd": 240,
+      "unit": "seat",
+      "sessionFactor": 1.25,
+      "weeklyFactor": null,
+      "verifiedNoSessionLimit": false,
+      "code": true,
+      "opus": true,
+      "projects": "有",
+      "research": true,
+      "fable": "不含在席位额度内，需组织开放并走用量积分",
+      "apiCreditsUsd": 20,
+      "sourceIds": [
+        "pricing",
+        "team",
+        "credits",
+        "fable",
+        "usageCredits"
+      ]
+    },
+    {
+      "id": "team-premium",
+      "name": "Team 高级席位",
+      "monthlyUsd": 125,
+      "annualUsd": 1200,
+      "unit": "seat",
+      "sessionFactor": 6.25,
+      "weeklyFactor": null,
+      "verifiedNoSessionLimit": false,
+      "code": true,
+      "opus": true,
+      "projects": "有",
+      "research": true,
+      "fable": "包含在套餐内，最多使用周额度的一半（需组织开放）",
+      "apiCreditsUsd": 100,
+      "sourceIds": [
+        "pricing",
+        "team",
+        "credits",
+        "fable"
+      ]
+    }
+  ],
+  "views": [
+    {
+      "id": "index",
+      "path": "/claude/plans",
+      "planIds": [
+        "free",
+        "pro",
+        "max",
+        "ultra",
+        "team-standard",
+        "team-premium"
+      ],
+      "fields": [
+        "price",
+        "session",
+        "weekly",
+        "code",
+        "opus",
+        "fable",
+        "apiCredits",
+        "management"
+      ],
+      "sourceIds": [
+        "usage"
+      ]
+    },
+    {
+      "id": "free-vs-pro",
+      "path": "/claude/plans/free-vs-pro",
+      "planIds": [
+        "free",
+        "pro"
+      ],
+      "fields": [
+        "price",
+        "session",
+        "weekly",
+        "code",
+        "opus",
+        "projects",
+        "research",
+        "fable",
+        "apiCredits"
+      ],
+      "sourceIds": [
+        "usage"
+      ]
+    },
+    {
+      "id": "pro-vs-max",
+      "path": "/claude/plans/pro-vs-max",
+      "planIds": [
+        "pro",
+        "max"
+      ],
+      "fields": [
+        "price",
+        "session",
+        "weekly",
+        "code",
+        "opus",
+        "fable",
+        "apiCredits"
+      ],
+      "sourceIds": [
+        "usage"
+      ]
+    },
+    {
+      "id": "max-vs-ultra",
+      "path": "/claude/plans/max-vs-ultra",
+      "planIds": [
+        "max",
+        "ultra"
+      ],
+      "fields": [
+        "price",
+        "session",
+        "weekly",
+        "code",
+        "fable",
+        "apiCredits"
+      ],
+      "sourceIds": [
+        "usage"
+      ]
+    },
+    {
+      "id": "team-vs-max",
+      "path": "/claude/plans/team-vs-max",
+      "planIds": [
+        "team-standard",
+        "team-premium",
+        "pro",
+        "max"
+      ],
+      "fields": [
+        "price",
+        "session",
+        "weekly",
+        "code",
+        "apiCredits",
+        "management"
+      ],
+      "sourceIds": [
+        "team",
+        "orgExport"
+      ]
+    }
+  ],
+  "team": {
+    "minimumSeats": 2,
+    "maximumSeats": 150,
+    "apiPoolCapUsd": 500,
+    "sourceIds": [
+      "team",
+      "credits"
+    ]
+  },
+  "policy": {
+    "apiCreditsNote": "附带 API 额度与 Claude 应用/交互式 Claude Code 的用量积分不同，不直接抵扣；适用项目及有效期按官方规则。",
+    "organizationExport": "Team 的 Primary Owner 可以导出组织数据，内容包括组织对话和用户数据。不要把个人订阅的隐私边界直接套到组织账号；具体可访问范围看官方说明与组织设置。",
+    "memberExport": "Owner 或 Primary Owner 先在组织的数据与隐私设置允许成员导出。开启后，成员可在网页或桌面端的 Settings > Privacy 导出自己的聊天；不包含上传文件的内容，Primary Owner 则走组织导出入口。"
+  }
+}
